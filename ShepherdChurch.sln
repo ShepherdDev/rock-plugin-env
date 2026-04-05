@@ -1,0 +1,44 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "RockWeb", "Rock\RockWeb\", "{35B077F7-09B7-4ECA-A554-3FBF55B30B1D}"
+	ProjectSection(WebsiteProperties) = preProject
+		TargetFrameworkMoniker = ".NETFramework,Version%3D4.7.2"
+		Debug.AspNetCompiler.VirtualPath = "/localhost_64706"
+		Debug.AspNetCompiler.PhysicalPath = "Rock\RockWeb\"
+		Debug.AspNetCompiler.TargetPath = "Rock\PrecompiledWeb\localhost_64706\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/localhost_64706"
+		Release.AspNetCompiler.PhysicalPath = "Rock\RockWeb\"
+		Release.AspNetCompiler.TargetPath = "Rock\PrecompiledWeb\localhost_64706\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "64706"
+		SlnRelativePath = "Rock\RockWeb\"
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FF0A5B41-B27B-444D-B974-56C42DA1798C}
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{35B077F7-09B7-4ECA-A554-3FBF55B30B1D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{35B077F7-09B7-4ECA-A554-3FBF55B30B1D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{35B077F7-09B7-4ECA-A554-3FBF55B30B1D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{35B077F7-09B7-4ECA-A554-3FBF55B30B1D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,11 @@
+{
+  "organization": {
+    "name": "Shepherd Church",
+    "code": "com.shepherdchurch"
+  },
+  "rock": {
+    "version": "17.6.1"
+  },
+  "plugins": [],
+  "toolVersion": "1.0.7"
+}
