@@ -6,6 +6,12 @@
   "rock": {
     "version": "17.6.1"
   },
-  "plugins": [],
+  "plugins": [
+    {
+      "path": "DigitalSignage",
+      "url": "https://github.com/ShepherdDev/digital-signage",
+      "branch": "master"
+    }
+  ],
   "toolVersion": "1.0.7"
 }

@@ -23,6 +23,14 @@ Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "RockWeb", "Rock\RockWeb\", 
 		VWDPort = "64706"
 		SlnRelativePath = "Rock\RockWeb\"
 	EndProjectSection
+	ProjectSection(ProjectDependencies) = postProject
+		{F48673A5-446E-40D5-AC11-C281F4E435A7} = {F48673A5-446E-40D5-AC11-C281F4E435A7}
+		{6C4AAC18-9391-4D42-8A80-54548388C1EC} = {6C4AAC18-9391-4D42-8A80-54548388C1EC}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "com.shepherdchurch.DigitalSignage", "DigitalSignage\com.shepherdchurch.DigitalSignage\com.shepherdchurch.DigitalSignage.csproj", "{F48673A5-446E-40D5-AC11-C281F4E435A7}"
+EndProject
+Project("{54A90642-561A-4BB1-A94E-469ADEE60C69}") = "com.shepherdchurch.DigitalSignage.Obsidian", "DigitalSignage\com.shepherdchurch.DigitalSignage.Obsidian\com.shepherdchurch.DigitalSignage.Obsidian.esproj", "{6C4AAC18-9391-4D42-8A80-54548388C1EC}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -40,5 +48,13 @@ Global
 		{35B077F7-09B7-4ECA-A554-3FBF55B30B1D}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{35B077F7-09B7-4ECA-A554-3FBF55B30B1D}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{35B077F7-09B7-4ECA-A554-3FBF55B30B1D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F48673A5-446E-40D5-AC11-C281F4E435A7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F48673A5-446E-40D5-AC11-C281F4E435A7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F48673A5-446E-40D5-AC11-C281F4E435A7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F48673A5-446E-40D5-AC11-C281F4E435A7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6C4AAC18-9391-4D42-8A80-54548388C1EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6C4AAC18-9391-4D42-8A80-54548388C1EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6C4AAC18-9391-4D42-8A80-54548388C1EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6C4AAC18-9391-4D42-8A80-54548388C1EC}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
