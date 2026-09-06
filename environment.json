@@ -11,6 +11,11 @@
       "path": "DigitalSignage",
       "url": "https://github.com/ShepherdDev/digital-signage",
       "branch": "master"
+    },
+    {
+      "path": "RockShopNotifications",
+      "url": "https://github.com/ShepherdDev/rock-shop-notifications",
+      "branch": "master"
     }
   ],
   "toolVersion": "1.0.7"
